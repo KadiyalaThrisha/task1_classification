@@ -1,0 +1,6 @@
+env1/
+# Specific sub-folder ignore rules in titanic_fastapi_project
+titanic_fastapi_project/__pycache__/
+titanic_fastapi_project/**/*.pyc
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
